@@ -186,7 +186,7 @@ Aetheris-Core/
 │   ├── tsconfig.json
 │   └── src/
 │       ├── env.ts              ← climbs to repo root, parses the master .env
-│       └── index.ts            ← auth, rate limit, JSON proxy, SSE pipe
+│       └── index.ts            ← auth, rate limit, JSON proxy, SSE 
 │
 ├── frontend/                   ← Next.js 15 tier
 │   ├── package.json / tsconfig.json / next.config.ts / postcss.config.mjs
