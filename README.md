@@ -157,7 +157,7 @@ Aetheris-Core/
 │       ├── api.py              ← FastAPI app + SSE endpoint + REST surface
 │       ├── config.py           ← root .env loader + public_config()
 │       ├── runtime.py          ← process singletons (stores, BM25, embedder)
-│       ├── telemetry.py        ← per-request async event bus + NodeTrace
+│       ├── telemetry.py        ← per-request async event bus + NodeTrac
 │       ├── llm.py              ← OpenAI-compatible streaming + extractive fallback
 │       ├── embeddings.py       ← local hashed embedder + remote embeddings client
 │       ├── attribution.py      ← HMAC-SHA256 citation attestations
