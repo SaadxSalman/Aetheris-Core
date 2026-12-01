@@ -138,7 +138,7 @@ Every loop is **hard-bounded**: `CRAG_MAX_REFORMULATIONS`, `GROUNDING_MAX_REPAIR
 2. **Everything is an event.** Every decision emits a structured SSE event; the UI is a pure projection of that stream.
 3. **Graceful polyglot fallback.** Supabase/Neo4j/LLM keys are *activations*, not requirements — the engine is fully functional offline.
 4. **Content-addressed truth.** Documents and chunks are identified by content hashes; ingestion is idempotent.
-5. **Attribution is cryptographic.** A citation that cannot be HMAC-verified is a bug
+5. **Attribution is cryptographic.** A citation that cannot be HMAC-verified is a bug.
 
 ---
 
