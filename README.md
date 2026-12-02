@@ -33,7 +33,7 @@ Instead of the classic linear pipeline *(query → embed → top-k chunk → gen
 └─────────────────────────────┘
         │ grounded
         ▼
-  Final streamed response  +  HMAC-attested citations  +  trace telemetr
+  Final streamed response  +  HMAC-attested citations  +  trace telemetry
 ```
 
 ---
