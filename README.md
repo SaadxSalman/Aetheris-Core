@@ -2,7 +2,7 @@
 
 **Autonomous Multi-Modal Polyglot GraphRAG Engine** — a self-healing, stateful, multi-agent enterprise intelligence mesh that *refuses to hallucinate*.
 
-Instead of the classic linear pipeline *(query → embed → top-k chunk → generate)*, Aetheris Core executes a **conditional LangGraph state machine** that decomposes cross-domain questions, runs **parallel hybrid searches** across a dual-engine store (**BM25 + dense vectors + Personalized PageRank knowledge-graph traversal**), **reranks with a cross-encoder**, **grades its own context (Corrective RAG)**, self-corrects through a query-reformulation loop or a **live web-search fallback**, verifies **grounding** before a single token is streamed, and attaches an **HMAC cryptographic attestation to every citation** — all isualized live on a **React Flow telemetry canvas** over **Server-Sent Events**.
+Instead of the classic linear pipeline *(query → embed → top-k chunk → generate)*, Aetheris Core executes a **conditional LangGraph state machine** that decomposes cross-domain questions, runs **parallel hybrid searches** across a dual-engine store (**BM25 + dense vectors + Personalized PageRank knowledge-graph traversal**), **reranks with a cross-encoder**, **grades its own context (Corrective RAG)**, self-corrects through a query-reformulation loop or a **live web-search fallback**, verifies **grounding** before a single token is streamed, and attaches an **HMAC cryptographic attestation to every citation** — all visualized live on a **React Flow telemetry canvas** over **Server-Sent Events**.
 
 ```
    User Query
